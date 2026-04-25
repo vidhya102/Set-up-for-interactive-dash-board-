@@ -1,7 +1,5 @@
 import streamlit as st
 
-st.title("🚗 BAJA Interactive Dashboard")
+st.markdown("<h1 style='text-align: center;'>🚗 BAJA Interactive Dashboard</h1>", unsafe_allow_html=True)
 
-st.write("Welcome to your multi-page dashboard!")
-
-st.write("Use the sidebar to navigate between pages.")
+st.markdown("<p style='text-align: center;'>Real-time Vehicle Monitoring System</p>", unsafe_allow_html=True)
